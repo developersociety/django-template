@@ -1,4 +1,4 @@
-Django==5.2.18
+Django==5.2.20
 asgiref==3.11.0
 psycopg==3.3.2
 Pillow==13.0.0
